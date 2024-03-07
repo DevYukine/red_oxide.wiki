@@ -1,1 +1,1 @@
-Welcome to the red_oxide wiki! Test
+Welcome to the red_oxide wiki!
